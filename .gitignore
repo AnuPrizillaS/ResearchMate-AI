@@ -1,0 +1,21 @@
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE files
+.vscode/
+
+# Test cache
+.pytest_cache/
+
+# Generated data
+data/vector_store/
